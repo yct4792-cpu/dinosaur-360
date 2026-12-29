@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>恐龙 360 · Dinosaur 360</title>
+<meta name="claude:search" content="3D恐龙百科，中英文。可转动、放大的立体恐龙模型，走路和吼叫动画、骨架透视、和人比大小，化石地图、时间轴、演化树、故事。A 3D dinosaur encyclopedia in Chinese and English.">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#/home"><span class="logo" id="logo">🦖</span><span><b>恐龙 360</b><small>Dinosaur Encyclopedia</small></span></a>
+  <div id="langs" role="group" aria-label="语言 Language"><button type="button" data-lang="zh">中</button><button type="button" data-lang="bi">中+EN</button><button type="button" data-lang="en">EN</button></div>
+  <button id="btnTheme" class="hbtn" type="button" aria-label="深色 / 浅色 Dark or light">◐</button>
+</header>
+<main id="view"><p class="loading">正在孵化恐龙… Hatching dinosaurs…</p></main>
+<nav id="nav" aria-label="Main">
+  <a href="#/home" data-r="home"><i>🏠</i><span data-zh="首页" data-en="Home">首页</span></a>
+  <a href="#/dinos" data-r="dinos"><i>🦕</i><span data-zh="图鉴" data-en="Dinos">图鉴</span></a>
+  <a href="#/compare" data-r="compare"><i>📏</i><span data-zh="比大小" data-en="Compare">比大小</span></a>
+  <a href="#/map" data-r="map"><i>🌍</i><span data-zh="化石地图" data-en="Map">化石地图</span></a>
+  <a href="#/history" data-r="history"><i>📜</i><span data-zh="历史" data-en="History">历史</span></a>
+</nav>
+<div id="dino" hidden role="dialog" aria-modal="true" aria-labelledby="dName">
+  <div class="dhead">
+    <button type="button" id="dClose" aria-label="返回 Back">‹</button>
+    <h2 id="dName"></h2>
+    <button type="button" id="dSave" aria-label="收藏 Save">☆</button>
+  </div>
+  <div class="dmain">
+    <div class="dstagewrap">
+      <div class="stage" id="dStage">
+        <div id="hots"></div>
+        <div class="zoom"><button type="button" data-z="in" aria-label="放大 Zoom in">＋</button><button type="button" data-z="out" aria-label="缩小 Zoom out">－</button><button type="button" data-z="reset" aria-label="还原 Reset">⟲</button></div>
+        <div id="partCard" hidden></div>
+        <p class="hint" id="hint"></p>
+      </div>
+      <div class="tbar" id="tbar"></div>
+    </div>
+    <div class="dinfo" id="dInfo"></div>
+  </div>
+</div>
+<div id="modal" hidden><div class="sheet" role="dialog" aria-modal="true"><div class="shead"><h3 id="mTitle"></h3><button type="button" id="mClose" aria-label="关闭 Close">✕</button></div><div class="sbody" id="mBody"></div></div></div>
+<script>/*DATA*/</script>
+<script>/*APP*/</script>
+</body>
+</html>
